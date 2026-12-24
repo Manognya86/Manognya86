@@ -31,7 +31,7 @@ class Manognya:
         self.location  = "Dearborn, MI, USA 📍"
         self.degree    = "MS Artificial Intelligence"
         self.school    = "University of Michigan-Dearborn"
-        self.gpa       = "3.6 / 4.0  |  Dec 2026"
+        self.gpa       = "3.9 / 4.0  |  Dec 2026"
         self.role      = "Graduate Research Assistant"
         self.research  = "Computer Vision & Hybrid AI"
         self.building  = [
