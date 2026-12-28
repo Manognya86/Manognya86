@@ -1,216 +1,105 @@
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1a1b27,100:0d1117&height=200&section=header&text=Manognya%20Lokesh%20Reddy&fontSize=50&fontColor=58A6FF&animation=fadeIn&fontAlignY=50&desc=AI%20%26%20ML%20Engineer%20%7C%20Researcher%20%7C%20Builder&descAlignY=72&descSize=20&descColor=a0c4ff" />
+<p><a href="https://manognya86.github.io/Portfolio/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/hero-tall-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/hero-wide-still.webp">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/hero-tall.webp">
+    <img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/hero-wide.webp" width="100%" alt="Driving down a wet highway at dusk. Two overhead signs pass by. The first reads: Manognya Lokesh Reddy, perception and machine learning engineer. The second reads: Exit 2027, full-time roles, AI, ML and data, January. Green boxes follow the cars and show how far away each one is.">
+  </picture>
+</a></p>
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=800&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=🎓+MS+Artificial+Intelligence+%40+UMich-Dearborn;🔬+Graduate+Research+Assistant;🤖+Deep+Learning+%7C+NLP+%7C+Computer+Vision;☁️+AWS+%7C+GCP+%7C+Azure;🚀+Building+AI+that+matters)](https://git.io/typing-svg)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manognya-lokesh-reddy-/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manognya86)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://manognya86.github.io/Portfolio/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/captain_chaos_86_)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manognya.l2003@gmail.com)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Manognya86&color=58A6FF&style=flat-square&label=Profile+Views)
-
-</div>
-
----
-
-<!-- About Me Section with GIF -->
-<img align="right" alt="AI Coding" width="360" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-## 👩‍💻 About Me
-
-```python
-class Manognya:
-    def __init__(self):
-        self.name      = "Manognya Lokesh Reddy"
-        self.location  = "Dearborn, MI, USA 📍"
-        self.degree    = "MS Artificial Intelligence"
-        self.school    = "University of Michigan-Dearborn"
-        self.gpa       = "3.9 / 4.0  |  Dec 2026"
-        self.role      = "Graduate Research Assistant"
-        self.research  = "Computer Vision & Hybrid AI"
-        self.building  = [
-            "Federated Learning + Adversarial Resilience",
-            "Differential Privacy for ML",
-            "Monocular Distance Estimation"
-        ]
-        self.ask_me    = ["LLMs", "NLP", "CV", "MLOps",
-                          "Python", "AWS", "GCP"]
-        self.fun_fact  = (
-            "🏊 National-level swimmer  "
-            "⚽ State-level footballer  "
-            "🥁 Mridangam artist"
-        )
-```
-
-<br clear="right"/>
-
----
-
-<!-- Divider GIF -->
-<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" />
-
-## 🛠️ Tech Stack
-
-<!-- Languages -->
-<details open>
-<summary><b>💻 Languages</b></summary>
-<br/>
 <p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <a href="https://manognya86.github.io/Portfolio/"><img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/button-portfolio.svg" height="36" alt="Portfolio"></a>
+  <a href="https://manognya86.github.io/Portfolio/assets/Manognya-Lokesh-Reddy-Resume.pdf"><img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/button-resume.svg" height="36" alt="Resume"></a>
+  <a href="https://www.linkedin.com/in/manognya-lokesh-reddy-/"><img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/button-linkedin.svg" height="36" alt="LinkedIn"></a>
+  <a href="https://scholar.google.com/citations?user=wA3lfJ0AAAAJ&hl=en"><img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/button-scholar.svg" height="36" alt="Google Scholar"></a>
+  <a href="mailto:manognya.l2003@gmail.com"><img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/button-email.svg" height="36" alt="Email"></a>
 </p>
-</details>
 
-<!-- AI/ML -->
-<details open>
-<summary><b>🤖 AI / ML / Deep Learning</b></summary>
-<br/>
+I build machine learning for vehicles, energy, health care, finance and security. Most of my work is on how cars see: cameras, radar, and measuring distance with a single camera. From June to December 2026 I was an ADAS perception engineer intern at **MAGNA Electronics**, where I built a PyTorch radar backbone that gives a camera-only bird’s-eye-view system range and velocity. Since February 2026 I have also been a graduate research assistant at the **University of Michigan-Dearborn**.
+
+**I’m looking for full-time AI, machine learning and data roles in the US from January 2027.**
+
+## Research
+
+<p><a href="https://manognya86.github.io/Portfolio/#research">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/gauges-tall-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/gauges-wide-still.webp">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/gauges-tall.webp">
+    <img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/gauges-wide.webp" width="100%" alt="A car’s instrument cluster. Three needles climb to: 99% of license plates detected on the road, more than 6,500 battery models known from a photo, and 20 published cooling designs for AI data centers replicated.">
+  </picture>
+</a></p>
+
+- **[License plates](https://arxiv.org/abs/2607.00319):** one camera measures the distance to the car ahead, using the letters on its plate as the ruler. Tested on 2,265 field measurements in overcast light, dusk, night, rain and glare.
+- **Batteries:** a photo goes in; the model, chemistry and composition come out, with hazards from the Safety Data Sheet. Chemistry is right 99.7% of the time on brands it has never seen.
+- **Cooling:** a 200 kW facility modeled in Modelica, to compare yearly energy overhead and water use across climates.
+
+## Projects
+
 <p align="center">
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge&logo=xgboost&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-<img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
+  <a href="https://github.com/Manognya86/ece5831-2026-final-project/tree/multilingual"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/sign-sentraai-still.webp"><img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/sign-sentraai.webp" width="414" alt="SentraAI: scores each prompt for injection attacks before it reaches a language model."></picture></a>
+  <a href="https://github.com/Manognya86/TRUSTFLUX-FEDERATED-LEARNING-WITH-ADVERSARIAL-RESILIENCE"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/sign-trustflux-still.webp"><img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/sign-trustflux.webp" width="414" alt="TrustFlux: federated learning for health care that holds up when some hospitals send bad updates."></picture></a>
+  <a href="https://github.com/Manognya86/Hack-Michigan"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/sign-gridwatch-still.webp"><img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/sign-gridwatch.webp" width="414" alt="GridWatch AI: scores utility poles by how likely they are to fail, on a normal day and in a storm."></picture></a>
+  <a href="https://github.com/Manognya86/Multi-Model-Fake-News-Detection"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/sign-fake-news-still.webp"><img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/sign-fake-news.webp" width="414" alt="Multimodal fake news detection: judges a post by its words, its images, who shared it and how it spread."></picture></a>
+  <a href="https://github.com/Manognya86/bone-fracture-detection-"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/sign-bone-fracture-still.webp"><img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/sign-bone-fracture.webp" width="414" alt="Bone fracture detection: finds fractures in X-ray images. It flags 89 of 100 X-rays that show one."></picture></a>
+  <a href="https://github.com/Manognya86/MultiPDF"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/sign-docu-detective-still.webp"><img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/sign-docu-detective.webp" width="414" alt="Docu Detective.AI: ask a long PDF a question, and get the answer in the language you read."></picture></a>
 </p>
-</details>
 
-<!-- Cloud -->
-<details open>
-<summary><b>☁️ Cloud & DevOps</b></summary>
-<br/>
-<p align="center">
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-</p>
-</details>
+**Watch them run:** [SentraAI](https://manognya86.github.io/Portfolio/watch/sentraai/) · [TrustFlux](https://manognya86.github.io/Portfolio/watch/trustflux/) · [GridWatch AI](https://www.youtube.com/watch?v=NfiZTIL97n4) · [Fake news detection](https://www.youtube.com/watch?v=gaqDzbCy_nU) · [Bone fractures](https://manognya86.github.io/Portfolio/watch/bone-fracture-detection/) · [Docu Detective.AI](https://manognya86.github.io/Portfolio/watch/docu-detective/)
 
-<!-- Databases -->
-<details open>
-<summary><b>🗄️ Databases & Big Data</b></summary>
-<br/>
-<p align="center">
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
-<img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge&logo=databricks&logoColor=white"/>
-</p>
-</details>
+More to explore:
 
-<!-- BI & Robotics -->
-<details open>
-<summary><b>📊 Visualization, BI & Other</b></summary>
-<br/>
-<p align="center">
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-</p>
-</details>
+- **[rowblame](https://github.com/Manognya86/rowblame)** finds which slice of a data update hurts your model, even when the update helps overall.
+- **[neverfirst](https://github.com/Manognya86/neverfirst)** proves which items in a vector index no query can ever rank first.
+- **[Differential privacy](https://github.com/Manognya86/Portfolio/tree/main/code/differential-privacy)** measures how much accuracy a model gives up to keep its training data private.
+- **[AEGAN + SRGAN](https://github.com/Manognya86/Manognya86-AE-GAN-SRGAN-for-Hi-Res-Image-Synthesis-PyTorch)** colorizes and upscales historical and low-resolution images.
+- **[LIFELOG Home](https://github.com/Manognya86/HackDearborn5)** works out how long a medicine stays safe once it has been warm.
+- **[Spacetime Chat](https://github.com/Manognya86/Spacetime-chat-application)** is a chat where time runs at a different speed for each person.
 
-<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" />
+## Open source
 
-## 📜 Publications
+<p><a href="https://github.com/uber/causalml/pull/1171">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/merge-tall-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/merge-wide-still.webp">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/merge-tall.webp">
+    <img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/merge-wide.webp" width="100%" alt="A wet highway at dusk, seen from above. Six cars, each labeled with one of my pull requests to uber/causalml or csinva/imodels, drive up a ramp and merge into the lane marked main. The label turns from green to purple as each car merges.">
+  </picture>
+</a></p>
 
-<div align="center">
+Merged in December 2026:
 
-> 🏆 **6 peer-reviewed papers & industry publications** across Computer Vision, AI Safety, Healthcare AI & Ethics
+- **uber/causalml**, uplift modeling and causal inference
+  - [Compute uplift tree feature importances from the split gains](https://github.com/uber/causalml/pull/1171)
+  - [Return a bootstrap interval for each treatment’s own average effect](https://github.com/uber/causalml/pull/1238)
+  - [Keep stored bootstrap models after a bootstrap estimate](https://github.com/uber/causalml/pull/1239)
+  - [Fix uplift tree pruning with missing values and on a second fit](https://github.com/uber/causalml/pull/1172)
+- **csinva/imodels**, interpretable models
+  - [Fix truncated coefficients and squared weights in SLIM](https://github.com/csinva/imodels/pull/349)
+  - [Fix sample weights in TaoTree](https://github.com/csinva/imodels/pull/350)
 
-</div>
+## Papers
 
-<table align="center">
-  <tr>
-    <th>Year</th>
-    <th>Paper</th>
-    <th>Venue</th>
-  </tr>
-  <tr>
-    <td align="center"><b>2026</b></td>
-    <td>🚗 <b>Physics-Grounded Monocular Vehicle Distance Estimation Using Standardized License Plate Typography</b></td>
-    <td><img src="https://img.shields.io/badge/ASME-DRIVN2026-red?style=flat-square"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>2026</b></td>
-    <td>🚗 <b>Typography-Based Monocular Distance Estimation Framework for Vehicle Safety Systems</b></td>
-    <td><img src="https://img.shields.io/badge/ASME-IDETC%2FCIE2026-red?style=flat-square"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>2025</b></td>
-    <td>🩺 <b>Automated White Blood Cell Subtype Classification</b> — Deep Learning, 95% accuracy</td>
-    <td><img src="https://img.shields.io/badge/IJARESM-Vol.13%20Is.5-blue?style=flat-square"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>2024</b></td>
-    <td>⚖️ <b>Bias and Fairness in AI Models</b> — Ethical AI & mitigation strategies</td>
-    <td><img src="https://img.shields.io/badge/IJISRT-Vol.9%20Is.9-blue?style=flat-square"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>2024</b></td>
-    <td>💬 <b>Docu Detective.AI – A PDF Referencing Chatbot</b> — LLM-based multilingual retrieval</td>
-    <td><img src="https://img.shields.io/badge/IRJIET-Vol.8%20Is.4-blue?style=flat-square"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>2024</b></td>
-    <td>📈 <b>Time Series Forecasting using ML Models</b> — Industry Project</td>
-    <td><img src="https://img.shields.io/badge/YouTube-Donyati-FF0000?style=flat-square&logo=youtube"/></td>
-  </tr>
-</table>
+- [Calibrated Multichannel Monocular Ranging From Standardized License Plates With Metrology-Exact Validation](https://arxiv.org/abs/2607.00319)<br>arXiv:2607.00319
+- [Physics-Grounded Monocular Vehicle Distance Estimation Using Standardized License Plate Typography](https://arxiv.org/abs/2604.12239)<br>ASME DRIVN2026-191429, 2026
+- [Typography-Based Monocular Distance Estimation Framework for Vehicle Safety Systems](https://arxiv.org/abs/2603.22781)<br>ASME IDETC/CIE2026-195012, 2026
+- [Automated White Blood Cell Subtype Classification: A Robust Deep Learning Approach for Precision Diagnostics](https://www.ijaresm.com/automated-white-blood-cell-subtype-classification-a-robust-deep-learning-approach-for-precision-diagnostics)<br>IJARESM, volume 13, issue 5, 2025
+- [Bias and Fairness in AI Models: How Can Bias in AI Models Be Identified, Mitigated, and Prevented in Data Science Practices?](https://www.ijisrt.com/bias-and-fairness-in-ai-models-how-can-bias-in-ai-models-be-identified-mitigated-and-prevented-in-data-science-practices)<br>IJISRT, volume 9, issue 9, 2024
+- [Docu Detective.AI: A PDF Referencing Chatbot](https://irjiet.com/Volume-8/Issue-4-April-2024/Docu-Detective-AI-A-Pdf-Referencing-Chatbot/2226)<br>IRJIET, volume 8, issue 4, 2024
 
-<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" />
+## Skills
 
-## 🐍 Contribution Graph
+<p><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/skills-board-still.webp">
+    <img src="https://raw.githubusercontent.com/Manognya86/Manognya86/main/assets/skills-board.webp" width="100%" alt="An amber message board beside a wet highway at dusk. It steps through my skills. The full list is below.">
+  </picture></p>
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Manognya86/Manognya86/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Manognya86/Manognya86/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-</div>
+- **Languages:** Python, C++, SQL, HTML, CSS
+- **Machine learning:** PyTorch, TensorFlow, OpenCV, Transformers, scikit-learn, XGBoost, Keras, LightGBM, NumPy, Pandas
+- **Data and cloud:** AWS, Docker, FastAPI, Spark, Airflow, MLflow, GCP, Azure, Databricks, Kubeflow, Flask, Hadoop, CI/CD
+- **Robotics and simulation:** ROS, CARLA, Gazebo, Modelica, RViz, Linux
+- **Methods:** sensor fusion, CNNs, LLMs, NLP, Kalman filters, time series, hypothesis testing
 
-> 💡 **To enable the snake animation:** Go to your `Manognya86/Manognya86` repo → **Actions** → search for "Generate Snake" → create a workflow using [platane/snk](https://github.com/Platane/snk) to auto-generate the SVG on a schedule.
+## Away from the desk
 
----
-
-<!-- Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=120&section=footer&text=Let's+build+something+amazing+together!&fontSize=18&fontColor=58A6FF&animation=fadeIn&fontAlignY=65" />
-
-<div align="center">
-
-*"Turning data into decisions, and models into impact."* 🚀
-
-</div>
+I swam for Karnataka at the national level, played football at the state level, and studied the mridangam, a South Indian drum, for ten years.
